@@ -9,12 +9,6 @@ Core para la gestión de productos y órdenes en una plataforma de e-commerce.
 
 ---
 
-## Integrantes del grupo
-
-- **Vallante Agustin Alfredo** – Legajo: 50165
-
----
-
 ## Endpoints de Productos
 
 Ruta base: `/api/products`
